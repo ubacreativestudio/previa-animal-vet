@@ -1,0 +1,96 @@
+:root{
+  --ink:#1c1913; --charcoal:#171512; --gold:#b29762; --gold-dark:#8f7647;
+  --cream:#faf6ef; --sand:#f1e8d8; --red:#c81e1e; --muted:#5d5648; --line:#e3d8c3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+img{max-width:100%;display:block}
+h1,h2{font-family:"Fraunces",Georgia,serif;line-height:1.12;margin:.2em 0 .5em;color:var(--charcoal)}
+h1{font-size:clamp(2.1rem,5vw,3.6rem)}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+h3{margin:.2em 0 .45em;font-size:1.12rem;color:var(--charcoal)}
+p{margin:.6em 0}
+a{color:var(--gold-dark)}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;
+  padding:.7rem clamp(1rem,4vw,3rem);background:var(--charcoal);color:#fff}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff;font-family:"Fraunces",Georgia,serif;font-size:1.3rem;line-height:1.15}
+.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:2px solid var(--gold)}
+.brand small{display:block;font-family:"Plus Jakarta Sans",sans-serif;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+nav{display:flex;gap:1.1rem;flex-wrap:wrap;margin-left:auto}
+nav a{color:#f3ead9;text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#171512;font-weight:800;text-decoration:none;
+  padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--gold);transition:.2s}
+.btn:hover{background:var(--gold-dark);border-color:var(--gold-dark);color:#fff}
+.btn.small{padding:.55rem 1.1rem;font-size:.92rem}
+.btn.ghost{background:transparent;color:var(--charcoal)}
+.btn.ghost:hover{background:var(--sand);color:var(--charcoal)}
+.btn.lightbtn{background:#fff;border-color:#fff;color:var(--charcoal)}
+.btn.outline{background:transparent;border-color:var(--gold);color:#fff}
+.btn.outline:hover{background:var(--gold);color:var(--charcoal)}
+section{padding:clamp(2.4rem,6vw,4.5rem) clamp(1rem,5vw,4rem);max-width:1240px;margin:0 auto}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:800;color:var(--gold-dark);margin:0}
+.eyebrow.light{color:var(--gold)}
+.lead{font-size:1.16rem;color:var(--muted)}
+.actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0 .8rem}
+.center-actions{justify-content:center}
+.note{color:var(--muted);font-size:.94rem}
+figure{margin:0}
+figure img{width:100%;border-radius:20px;object-fit:cover}
+.hero figure img{aspect-ratio:4/3.4}
+figcaption{color:var(--muted);font-size:.9rem;padding:.55rem .2rem 0}
+.logoimg{background:#fff;aspect-ratio:1/1;object-fit:contain;padding:2rem;border:1px solid var(--line)}
+.authority{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding-top:0}
+.authority div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:14px;padding:1.1rem}
+.authority strong{display:block;font-family:"Fraunces",Georgia,serif;font-size:1.25rem;color:var(--charcoal)}
+.authority span{color:var(--muted);font-size:.92rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.split figure img{aspect-ratio:4/3.6}
+.textlink{font-weight:700}
+.band{background:var(--charcoal);color:#f3ead9;border-radius:28px;margin:1rem clamp(.6rem,3vw,2.5rem)}
+.band h2{color:#fff}
+.checks{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.8rem 2rem}
+.checks li{padding-left:1.7rem;position:relative}
+.checks li::before{content:"✚";position:absolute;left:0;color:var(--red);font-weight:800}
+.sectionlead{color:var(--muted);max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.1rem;margin-top:1.6rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.35rem}
+.card p{color:var(--muted);margin:0}
+.card h3::before{content:"✚ ";color:var(--red);font-size:.85em}
+.soft{background:var(--sand);border-radius:28px;margin:1rem clamp(.6rem,3vw,2.5rem)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.duo figure img{aspect-ratio:3/3.8}
+.steps{list-style:none;counter-reset:step;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem;margin-top:1.6rem}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.35rem;counter-increment:step}
+.steps li::before{content:counter(step);display:inline-flex;align-items:center;justify-content:center;
+  width:2rem;height:2rem;border-radius:50%;background:var(--gold);color:#171512;font-weight:800;margin-bottom:.6rem}
+.steps strong{display:block;color:var(--charcoal)}
+.steps span{color:var(--muted)}
+.faq{display:grid;gap:.8rem;margin-top:1.4rem;max-width:860px}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.25rem}
+summary{font-weight:700;cursor:pointer;color:var(--charcoal)}
+details p{color:var(--muted)}
+.center{text-align:center}
+.final p{color:var(--muted);max-width:560px;margin:0 auto 1.4rem}
+footer{background:var(--charcoal);color:#e9dfca;padding:2.4rem clamp(1rem,5vw,4rem);display:grid;gap:.35rem}
+footer strong{font-family:"Fraunces",Georgia,serif;font-size:1.3rem;color:#fff}
+footer a{color:var(--gold)}
+footer small{color:#b7ab92;margin-top:.8rem}
+.float{position:fixed;right:1rem;bottom:1rem;z-index:20;background:#1faa55;color:#fff;font-weight:800;
+  text-decoration:none;padding:.8rem 1.3rem;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media (max-width:860px){
+  .hero,.split{grid-template-columns:1fr}
+  .authority{grid-template-columns:1fr 1fr}
+  .checks{grid-template-columns:1fr}
+  nav{display:none}
+  header{justify-content:space-between}
+  .btn.small{font-size:.85rem;padding:.5rem .9rem}
+}
+@media (max-width:480px){
+  .authority{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr 1fr;gap:.6rem}
+  .brand{font-size:1.1rem}
+  .brand img{width:44px;height:44px}
+}
